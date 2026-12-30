@@ -1,0 +1,18 @@
+{
+ "models/decoder.onnx.gz": 38505207,
+ "models/encoder-fp16.onnx.gz": 23951886,
+ "models/encoder.onnx.gz": 48230620,
+ "models/numbers.onnx.gz": 13240020,
+ "models/segnet-fp16.onnx.gz": 26441896,
+ "models/segnet.onnx.gz": 53192325,
+ "models/staff.onnx.gz": 1454219,
+ "models/staff_h.onnx.gz": 1272556,
+ "python/homr.zip": 126535,
+ "python/numpy-2.4.6-cp314-cp314-pyemscripten_2026_0_wasm32.whl": 2960568,
+ "python/opencv_python-4.11.0.86-cp314-cp314-pyemscripten_2026_0_wasm32.whl": 10675764,
+ "python/pillow-12.2.0-cp314-cp314-pyemscripten_2026_0_wasm32.whl": 1037806,
+ "python/pyodide-lock.json": 119077,
+ "python/pyodide.asm.mjs": 1250259,
+ "python/pyodide.asm.wasm": 9597892,
+ "python/python_stdlib.zip": 2545550
+}
